@@ -154,7 +154,7 @@ Tap **Allow** on the Android permission prompt.
 **Option A — clone from Git:**
 
 ```bash
-git clone https://github.com/YOURUSER/lab-scanner.git
+git clone https://github.com/tessybigshark-rgb/scanner.git
 cd lab-scanner
 ```
 
