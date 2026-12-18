@@ -1,0 +1,11 @@
+{
+  "id": "my-check",
+  "severity": "LOW",
+  "category": "custom",
+  "request": {"method": "GET", "path": "/my-path", "headers": {"X-Test": "1"}},
+  "matchers": [
+    {"type": "status", "values": [200]},
+    {"type": "body", "regex": "expected"}
+  ],
+  "detail": "What this finding means."
+}
