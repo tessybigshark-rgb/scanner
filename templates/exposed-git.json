@@ -1,0 +1,15 @@
+{
+  "id": "exposed-git",
+  "severity": "HIGH",
+  "category": "exposure",
+  "request": {
+    "method": "GET",
+    "path": "/.git/HEAD",
+    "headers": {}
+  },
+  "matchers": [
+    {"type": "status", "values": [200]},
+    {"type": "body", "words": ["ref:", "refs/heads"]}
+  ],
+  "detail": "Exposed .git directory — source code leak."
+}
