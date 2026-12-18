@@ -1,0 +1,11 @@
+{
+  "id": "server-status",
+  "severity": "MEDIUM",
+  "category": "exposure",
+  "request": {"method": "GET", "path": "/server-status", "headers": {}},
+  "matchers": [
+    {"type": "status", "values": [200]},
+    {"type": "body", "words": ["Apache Server Status"]}
+  ],
+  "detail": "Apache server-status exposed."
+}
