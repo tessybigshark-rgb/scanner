@@ -155,7 +155,7 @@ Tap **Allow** on the Android permission prompt.
 
 ```bash
 git clone https://github.com/tessybigshark-rgb/scanner.git
-cd lab-scanner
+cd scanner
 ```
 
 **Option B — manual:**
@@ -189,8 +189,8 @@ Expected output:
 sudo apt update
 sudo apt install -y python3 python3-pip git
 pip3 install --user requests beautifulsoup4
-git clone https://github.com/YOURUSER/lab-scanner.git
-cd lab-scanner
+git clone https://github.com/tessybigshark-rgb/scanner.git
+cd scanner
 python3 -c "import requests, ssl, socket, json; print('✔ ready')"
 ```
 
@@ -199,8 +199,8 @@ python3 -c "import requests, ssl, socket, json; print('✔ ready')"
 ```bash
 sudo dnf install -y python3 python3-pip git
 pip3 install --user requests beautifulsoup4
-git clone https://github.com/YOURUSER/lab-scanner.git
-cd lab-scanner
+git clone https://github.com/tessybigshark-rgb/scanner.git
+cd scanner
 ```
 
 ### Arch
@@ -208,8 +208,8 @@ cd lab-scanner
 ```bash
 sudo pacman -S --needed python python-pip git
 pip install --user requests beautifulsoup4
-git clone https://github.com/YOURUSER/lab-scanner.git
-cd lab-scanner
+git clone https://github.com/tessybigshark-rgb/scanner.git
+cd scanner
 ```
 
 ### macOS
@@ -217,8 +217,8 @@ cd lab-scanner
 ```bash
 brew install python git
 pip3 install requests beautifulsoup4
-git clone https://github.com/YOURUSER/lab-scanner.git
-cd lab-scanner
+git clone https://github.com/tessybigshark-rgb/scanner.git
+cd scanner
 ```
 
 ### Windows (WSL recommended)
@@ -227,8 +227,8 @@ cd lab-scanner
 # inside WSL2 (Ubuntu)
 sudo apt update && sudo apt install -y python3 python3-pip git
 pip3 install requests beautifulsoup4
-git clone https://github.com/YOURUSER/lab-scanner.git
-cd lab-scanner
+git clone https://github.com/tessybigshark-rgb/scanner.git
+cd scanner
 ```
 
 ---
