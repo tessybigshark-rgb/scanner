@@ -1,0 +1,10 @@
+{
+  "id": "wildcard-cors",
+  "severity": "MEDIUM",
+  "category": "cors",
+  "request": {"method": "GET", "path": "/", "headers": {}},
+  "matchers": [
+    {"type": "header", "name": "Access-Control-Allow-Origin", "values": ["*"]}
+  ],
+  "detail": "Wildcard CORS."
+}
