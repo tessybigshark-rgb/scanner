@@ -1,0 +1,14 @@
+{
+  "id": "missing-hsts",
+  "severity": "MEDIUM",
+  "category": "headers",
+  "request": {
+    "method": "GET",
+    "path": "/",
+    "headers": {}
+  },
+  "matchers": [
+    {"type": "header_missing", "name": "Strict-Transport-Security"}
+  ],
+  "detail": "HSTS header not set."
+}
