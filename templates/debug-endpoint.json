@@ -1,0 +1,11 @@
+{
+  "id": "debug-endpoint",
+  "severity": "MEDIUM",
+  "category": "exposure",
+  "request": {"method": "GET", "path": "/debug", "headers": {}},
+  "matchers": [
+    {"type": "status", "values": [200, 401, 403]},
+    {"type": "body", "regex": "(?i)(debug|trace|stack|exception)"}
+  ],
+  "detail": "Debug endpoint reachable."
+}
