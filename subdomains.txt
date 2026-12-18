@@ -1,0 +1,56 @@
+# Lab scanner subdomain wordlist
+# One word per line. Lines starting with # are ignored.
+# Scope: only words that resolve under YOUR root domain matter.
+
+# common
+www
+api
+app
+dev
+staging
+test
+admin
+portal
+
+# infra
+mail
+smtp
+imap
+vpn
+ftp
+ssh
+
+# tooling
+git
+gitlab
+jenkins
+ci
+cd
+grafana
+kibana
+prometheus
+
+# content
+blog
+docs
+wiki
+cdn
+static
+media
+
+# auth
+auth
+sso
+login
+id
+oauth
+
+# misc
+db
+database
+redis
+cache
+queue
+worker
+status
+monitor
